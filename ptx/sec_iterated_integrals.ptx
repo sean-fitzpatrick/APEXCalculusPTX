@@ -575,7 +575,7 @@
       </solution>
     </example>
 
-    <exercise component="proteus" label="APEX-PROTEUYS-sec14-1-area-sata-01">
+    <exercise component="proteus" label="APEX-PROTEUS-sec14-1-area-sata-01">
       <title>PROTEUS EXERCISE</title>
       <statement>
         <p>Let <m>R</m> be the triangular region described by <m>0\le y\le x\le2</m>. Without evaluating any integrals, select all expressions that represent the area of <m>R</m>.</p>
