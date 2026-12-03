@@ -342,7 +342,7 @@
       </solution>
     </example>
 
-    <exercise component="proteus" label="APEX-PROTEUS-partial-derivative-1-v1">
+    <exercise component="proteus" label="APEX-PROTEUS-sec-13_3-partial-derivative-1-v1">
       <title>PROTEUS EXERCISE</title>
       <statement>
         <p>
@@ -357,7 +357,7 @@
         <p>
           Thinking about the ways in which a limit in two variables can fail to exist,
           and what you have just learned about partial derivatives,
-          explain why this approach is doomed to failure.
+          explain why this approach is doomed to fail.
         </p>
       </statement>
       <response/>
