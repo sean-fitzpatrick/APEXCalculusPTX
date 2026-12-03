@@ -267,6 +267,77 @@
       </solution>
     </example>
 
+    <exercise component="proteus" label="APEX-PROTEUS-sec12-3-constant-speed-mc-01">
+      <title>PROTEUS EXERCISE</title>
+      <statement>
+        <p>
+          A particle moves around a circle at a constant positive speed. 
+          A student claims, <q>Its acceleration must be zero because its speed is not changing.</q> 
+          Which statement best explains the error?
+        </p>
+      </statement>
+      <choices randomize="yes">
+        <choice correct="yes">
+          <statement>
+            <p>
+              Velocity includes direction as well as magnitude. 
+              The particle's velocity changes direction, so it has nonzero acceleration directed toward the center.
+            </p>
+          </statement>
+          <feedback>
+            <p>
+              Correct. Constant speed means constant velocity magnitude, not constant velocity. 
+              In uniform circular motion, acceleration changes the direction of velocity and points toward the center, 
+              perpendicular to velocity.
+            </p>
+          </feedback>
+        </choice>
+        <choice correct="no">
+          <statement>
+            <p>
+              The acceleration points in the direction of velocity because the particle is moving forward.
+            </p>
+          </statement>
+          <feedback>
+            <p>
+              Velocity describes the direction of motion; acceleration describes how velocity changes. 
+              Acceleration in the direction of a nonzero velocity would increase speed. 
+              Here acceleration changes direction while preserving speed.
+            </p>
+          </feedback>
+        </choice>
+        <choice correct="no">
+          <statement>
+            <p>
+              The acceleration points away from the center because the particle's position vector points outward.
+            </p>
+          </statement>
+          <feedback>
+            <p>
+              When the origin is at the center, the position vector points outward, 
+              but acceleration points inward. 
+              It turns the velocity toward the center rather than pushing the particle away from the circle.
+            </p>
+          </feedback>
+        </choice>
+        <choice correct="no">
+          <statement>
+            <p>
+              The acceleration is zero at each instant, but the changes accumulate over a full revolution.
+            </p>
+          </statement>
+          <feedback>
+            <p>
+              The velocity changes continuously throughout the motion. 
+              Its derivative is nonzero at every instant in uniform circular motion. 
+              If acceleration were zero throughout an interval, velocity would be constant there.
+            </p>
+          </feedback>
+        </choice>
+      </choices>
+      <hint><p>Compare the velocity vectors at two nearby points on the circle. Can vectors have the same length but different directions?</p></hint>
+    </exercise>
+
     <example xml:id="ex_motion2">
       <title>Analyzing Motion</title>
       <statement>
@@ -511,6 +582,96 @@
         </p>
       </solution>
     </example>
+
+    <exercise component="proteus" label="APEX-PROTEUS-sec12-3-same-path-open-01">
+      <title>PROTEUS EXERCISE</title>
+      <statement>
+        <p>
+          Two particles have position functions
+          <md>
+            \vec r_A(t)=\langle\cos t,\sin t\rangle,\qquad \vec r_B(t)=\langle\cos(2t),\sin(2t)\rangle
+          </md>,
+          for <m>0\le t\le2\pi</m>, with position measured in meters and time in seconds. 
+          A student claims, <q>Both particles trace the same circle, so they have the same velocity, acceleration, and total distance traveled.</q>
+        </p>
+        <p>
+          Match each quantity with the correct comparison of particles A and B. 
+          Use the full interval <m>0\le t\le2\pi</m> unless a time is specified. 
+          <!-- Use each selected response once. Three response blocks in the right column are distractors and will not be used. -->
+        </p>
+      </statement>
+      
+      <cardsort>
+        <match>
+          <premise order="1">Speeds throughout the interval</premise>
+          <response>A: <m>1</m> m/s; B: <m>2</m> m/s</response>
+        </match>
+        <match>
+          <premise order="2">Numbers of revolutions over the interval</premise>
+          <response>A: one revolution; B: two revolutions, both counterclockwise</response>
+        </match>
+        <match>
+          <premise order="3">Total distances traveled over the interval</premise>
+          <response>A: <m>2\pi</m> meters; B: <m>4\pi</m> meters</response>
+        </match>
+        <match>
+          <premise order="4">Velocities at <m>t=0</m></premise>
+          <response>A: <m>\langle0,1\rangle</m> m/s; B: <m>\langle0,2\rangle</m> m/s</response>
+        </match>
+        <match>
+          <premise order="5">Accelerations at <m>t=0</m></premise>
+          <response>A: <m>\langle-1,0\rangle</m> meters per second squared; B: <m>\langle-4,0\rangle</m> meters per second squared</response>
+        </match>
+        <match>
+          <premise order="6">Displacements over the full interval</premise>
+          <response>Both: <m>\langle0,0\rangle</m> meters</response>
+        </match>
+        <match><response>A: <m>2</m> m/s; B: <m>1</m> m/s</response></match>
+        <match><response>Both: <m>2\pi</m> meters</response></match>
+        <match><response>A: <m>\langle-1,0\rangle</m> meters per second squared; B: <m>\langle-2,0\rangle</m> meters per second squared</response></match>
+      </cardsort>
+      <feedback>
+        <p>
+          The geometric path alone does not specify the timing or number of traversals. 
+          Compare angular rates, differentiate for velocity and acceleration, 
+          and use the endpoints for displacement.
+        </p>
+      </feedback>
+      <hint>
+        <p>
+          Compare how quickly the angles <m>t</m> and <m>2t</m> change. 
+          Differentiate each position function to find velocity and acceleration. 
+          Displacement depends on endpoints, while distance counts all travel, 
+          including repeated trips around the circle.
+        </p>
+      </hint>
+      <solution>
+        <p>
+          Both paths are the unit circle, but the position functions specify different rates of travel. 
+          Particle A's angle increases by <m>2\pi</m> over the interval, so it completes one revolution. 
+          Particle B's angle increases by <m>4\pi</m>, so it completes two revolutions in the same direction.
+        </p>
+        <p>
+          The velocities are
+          <md>
+            \vec v_A(t)=\langle-\sin t,\cos t\rangle,\qquad \vec v_B(t)=\langle-2\sin(2t),2\cos(2t)\rangle
+          </md>.
+          The speeds are therefore <m>1</m> and <m>2</m> meters per second, respectively. 
+          Over <m>2\pi</m> seconds, the total distances are <m>2\pi</m> meters for A and <m>4\pi</m> meters for B.
+        </p>
+        <p>
+          At <m>t=0</m>, both particles are at <m>(1,0)</m>, 
+          but their velocities are <m>\vec v_A(0)=\langle0,1\rangle</m> and <m>\vec v_B(0)=\langle0,2\rangle</m>. 
+          Differentiating again gives <m>\vec a_A(0)=\langle-1,0\rangle</m> and <m>\vec a_B(0)=\langle-4,0\rangle</m>. 
+          Thus, at this point, B has twice A's speed and four times its acceleration magnitude.
+        </p>
+        <p>
+          Both particles finish at their starting point, so both displacements are <m>\langle0,0\rangle</m>. 
+          Equal paths and equal displacements do not imply equal velocities, accelerations, or distances traveled.
+          A position function also specifies the timing and number of traversals.
+        </p>
+      </solution>
+    </exercise>
 
     <example xml:id="ex_motion3">
       <title>Analyzing the motion of a whirling ball on a string</title>
@@ -936,6 +1097,89 @@
       </solution>
     </example>
 
+    <exercise component="proteus" label="APEX-PROTEUS-sec12-3-projectile-apex-sata-01">
+      <title>PROTEUS EXERCISE</title>
+      <statement>
+        <p>
+          A ball is launched upward and to the right and then moves under gravity alone, with no air resistance. 
+          The positive <m>y</m>-direction is upward, and its acceleration is <m>\vec a(t)=\langle0,-g\rangle</m>, 
+          where <m>g\gt0</m>. Its initial horizontal velocity is positive.
+        </p>
+        <p>
+          Select all statements that are true at the highest point of the trajectory.
+        </p>
+      </statement>
+      <choices randomize="yes">
+        <choice correct="yes">
+          <statement>
+            <p>
+              The vertical component of velocity is zero, but the horizontal component is positive.
+            </p>
+          </statement>
+          <feedback>
+            <p>
+              Correct. The vertical component passes through zero as the ball changes from rising to falling. 
+              The horizontal component stays equal to its positive initial value because horizontal acceleration is zero.
+            </p>
+          </feedback>
+        </choice>
+        <choice correct="yes">
+          <statement>
+            <p>
+              The acceleration remains <m>\langle0,-g\rangle</m>.
+            </p>
+          </statement>
+          <feedback>
+            <p>Correct. Gravity continues to act at the highest point. 
+              A zero vertical velocity at one instant does not imply zero vertical acceleration.
+            </p>
+          </feedback>
+        </choice>
+        <choice correct="yes">
+          <statement>
+            <p>
+              The speed is positive and is smaller than at any other time during the flight.
+            </p>
+          </statement>
+          <feedback>
+            <p>
+              Correct. Writing the constant horizontal velocity as <m>u\gt0</m>, 
+              the speed is <m>\sqrt{u^2+v_y(t)^2}</m>. It is minimized when <m>v_y=0</m>, 
+              at which point it equals <m>u</m>.
+            </p>
+          </feedback>
+        </choice>
+        <choice correct="no">
+          <statement>
+            <p>
+              The ball is momentarily at rest because it stops rising.
+            </p>
+          </statement>
+          <feedback>
+            <p>
+              Only the vertical component of velocity is zero. 
+              The ball continues moving horizontally to the right, 
+              so its velocity vector is not the zero vector.
+            </p>
+          </feedback>
+        </choice>
+        <choice correct="no">
+          <statement>
+            <p>
+              The speed is constant throughout the flight because the acceleration is constant.
+            </p>
+          </statement>
+          <feedback>
+            <p>
+              Constant acceleration means velocity changes at a constant vector rate. 
+              Here the vertical velocity changes, so the speed decreases during ascent and increases during descent.
+            </p>
+          </feedback>
+        </choice>
+      </choices>
+      <hint><p>Analyze the horizontal and vertical components separately. Then use <m>\|\vec v\|=\sqrt{v_x^2+v_y^2}</m>.</p></hint>
+    </exercise>
+
     <example xml:id="ex_motion61">
       <title>Projectile Motion</title>
       <statement>
@@ -1215,6 +1459,56 @@
         <video width="98%" youtube="vLSocZ7XLQM" label="vid-vvf-motion-distance-eg" component="video"/>
       </solution>
     </example>
+
+    <exercise component="proteus" label="APEX-PROTEUS-sec12-3-recover-position-hparsons-01" language="math">
+      <title>PROTEUS EXERCISE</title>
+      <statement>
+        <p>
+          A particle has continuous acceleration <m>\vec a(t)</m>, 
+          initial velocity <m>\vec v(0)=\vec v_0</m>, and initial position <m>\vec r(0)=\vec r_0</m>. 
+          Arrange the tiles from left to right to form its position formula for <m>t\ge0</m>. 
+          Leave out any incorrect tiles.
+        </p>
+        <p>
+          Begin with the position at time <m>t</m>, followed by the initial position, 
+          the displacement due to the initial velocity, and then the displacement due to acceleration. 
+          The variables <m>s</m> and <m>u</m> are integration variables.
+        </p>
+      </statement>
+      <blocks layout="horizontal" randomize="yes">
+        <block order="4"><m>\vec r(t)=</m></block>
+        <block order="7"><m>\vec r_0</m></block>
+        <block order="2"><m>+\,t\vec v_0</m></block>
+        <block order="6"><m>+\displaystyle\int_0^t</m></block>
+        <block order="1"><m>\displaystyle\left(\int_0^s\vec a(u)\,du\right)</m></block>
+        <block order="5"><m>ds</m></block>
+        <block order="8" correct="no"><m>+\displaystyle\int_0^t\vec a(s)\,ds</m></block>
+        <block order="3" correct="no"><m>+\,t\vec a(t)</m></block>
+      </blocks>
+      <hint>
+        <p>
+          Integrating acceleration gives the change in velocity. 
+          Integrating velocity gives the change in position. 
+          Include the initial conditions at the appropriate stages.
+        </p>
+      </hint>
+      <solution>
+        <p>
+          First, <m>\vec v(s)=\vec v_0+\int_0^s\vec a(u)\,du</m>. 
+          Integrating velocity from <m>0</m> to <m>t</m> and adding the initial position gives
+          <md number="no">
+            \vec r(t)=\vec r_0+t\vec v_0+\int_0^t\left(\int_0^s\vec a(u)\,du\right)\,ds
+          </md>.
+          The initial position locates the starting point.
+          The term <m>t\vec v_0</m> accounts for motion at the initial velocity, 
+          and the nested integral adds the displacement caused by acceleration. 
+          A single integral of acceleration gives the change in velocity, 
+          so a second integration is needed to obtain displacement. 
+          When acceleration varies, its effect must be accumulated by integration; 
+          multiplying its value at time <m>t</m> by <m>t</m> generally does not give the change in velocity.
+        </p>
+      </solution>
+    </exercise>
 
     <p>
       In <xref ref="def_av_val"/>
