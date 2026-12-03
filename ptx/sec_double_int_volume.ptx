@@ -1402,20 +1402,45 @@
   <exercise component="proteus" label="APEX-PROTEUS-sec14-2-signed-volume-open-01">
       <title>PROTEUS EXERCISE</title>
       <statement>
-        <p>Let <m>R=[-1,1]\times[0,2]</m>. A student uses symmetry to conclude that</p>
-        <me>\iint_R x\,dA=0.</me>
-        <p>The student then claims, <q>The volume between the plane <m>z=x</m> and the <m>xy</m>-plane above <m>R</m> must be zero.</q></p>
-        <p>Explain why the integral is zero but the student's volume claim is incorrect. Write a double integral for the total geometric volume, and explain what its integrand measures. You do not need to evaluate it.</p>
+        <p>
+          Let <m>R=[-1,1]\times[0,2]</m>. A student uses symmetry to conclude that
+          <md>
+            \iint_R x\,dA=0
+          </md>.
+          The student then claims, <q>The volume between the plane <m>z=x</m> and the <m>xy</m>-plane above <m>R</m> must be zero.</q>
+        </p>
+        <p>
+          Explain why the integral is zero but the student's volume claim is incorrect. 
+          Write a double integral for the total geometric volume, and explain what its integrand measures. 
+          You do not need to evaluate it.
+        </p>
       </statement>
       <response/>
-      <hint><p>Compare the heights at <m>(x,y)</m> and <m>(-x,y)</m>. Do contributions below the <m>xy</m>-plane subtract from a signed integral or from geometric volume?</p></hint>
+      <hint>
+        <p>
+          Compare the heights at <m>(x,y)</m> and <m>(-x,y)</m>. 
+          Do contributions below the <m>xy</m>-plane subtract from a signed integral or from geometric volume?
+        </p>
+      </hint>
       <solution>
-        <p>The function <m>x</m> is positive on the right half of <m>R</m> and negative on the left half. Reflection across the <m>y</m>-axis pairs equal base areas with opposite function values, so the signed contributions cancel and <m>\iint_R x\,dA=0</m>.</p>
-        <p>The two parts of the solid both have positive geometric volume. At each base point, the vertical distance between <m>z=x</m> and <m>z=0</m> is <m>|x|</m>. Thus the total geometric volume is</p>
-        <me>V=\iint_R |x|\,dA=\int_0^2\int_{-1}^1 |x|\,dx\,dy.</me>
-        <p>Equivalently, split the region where the plane crosses <m>z=0</m> and use upper height minus lower height on each part:</p>
-        <me>V=\int_0^2\int_{-1}^0(-x)\,dx\,dy+\int_0^2\int_0^1 x\,dx\,dy.</me>
-        <p>A zero signed integral indicates cancellation here, not the absence of geometric volume.</p>
+        <p>
+          The function <m>x</m> is positive on the right half of <m>R</m> and negative on the left half. 
+          Reflection across the <m>y</m>-axis pairs equal base areas with opposite function values, 
+          so the signed contributions cancel and <m>\iint_R x\,dA=0</m>.
+        </p>
+        <p>
+          The two parts of the solid both have positive geometric volume. 
+          At each base point, the vertical distance between <m>z=x</m> and <m>z=0</m> is <m>|x|</m>. 
+          Thus the total geometric volume is
+          <md>
+            V=\iint_R |x|\,dA=\int_0^2\int_{-1}^1 |x|\,dx\,dy
+          </md>.
+          Equivalently, split the region where the plane crosses <m>z=0</m> and use upper height minus lower height on each part:
+          <md>
+            V=\int_0^2\int_{-1}^0(-x)\,dx\,dy+\int_0^2\int_0^1 x\,dx\,dy
+          </md>.
+          A zero signed integral indicates cancellation here, not the absence of geometric volume.
+        </p>
       </solution>
     </exercise>
 
